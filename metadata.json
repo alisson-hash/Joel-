@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix TipMiner Pro Analytics - Aviador 1 \u0026 Aviator 2",
+  "description": "Plataforma profissional de análise em tempo real para Aviator estilo Tipminer, com integração ao vivo via API e WebSocket, matriz de minutos, radar de sinais, estatísticas avançadas e gráficos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
